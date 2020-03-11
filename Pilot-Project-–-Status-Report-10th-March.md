@@ -6,7 +6,7 @@
 3) Completed the first draft of Coding Standards, Database Models & also a technical POC of Admin journey and demoed the same on 10th March. 
 
 
-**Work planned till 13th March:**(To be updated)
+**Work planned till 13th March:**
 1) Work on the feedback provided on Database Models and update accordingly. 
  2) Complete a POC on Candidate Journey/Quiz. 
  3) Complete the backlog of tasks/stories. 
