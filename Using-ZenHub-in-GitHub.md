@@ -1,6 +1,6 @@
 **Installing and using ZenHub**
 
-ZenHub browser is necessary in order to create Epics and change the status of a story/task in GitHub. ZenHub browser extension can be downloaded [here](https://www.zenhub.com/extension).
+ZenHub browser extension is necessary in order to create Epics and change the status of a story/task in GitHub. ZenHub browser extension can be downloaded [here](https://www.zenhub.com/extension).
 
 Once downloaded, you can see a new tab in GitHub for ZenHub as shown below - which can then be used to change the Status by drag & drop of stories/tasks into appropriate pipelines.  
 
