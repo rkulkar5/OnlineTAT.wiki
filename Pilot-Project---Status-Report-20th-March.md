@@ -6,7 +6,7 @@ Work Completed for this week
 4)	Most members of the development team are currently focused on the UI part of the user stories. 
 
 Work Planned for next week
-1)	Developing APIs/methods to connect to the backend DB using UI.
+1)	Developing APIs/methods to connect to the back-end DB using UI.
 2)	Integrating the work done by individual user stories. 
 3)	Prepare for the Sprint review. 
 4)	Prepare for 2nd Sprint by discussing the user stories to be included. 
