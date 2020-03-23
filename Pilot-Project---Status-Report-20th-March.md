@@ -8,5 +8,4 @@ Work Completed for this week
 Work Planned for next week
 1)	Developing APIs/methods to connect to the back-end DB using UI.
 2)	Integrating the work done by individual user stories. 
-3)	Prepare for the Sprint review. 
-4)	Prepare for 2nd Sprint by discussing the user stories to be included. 
+3)	Prepare for 2nd Sprint by discussing the user stories to be included. 
