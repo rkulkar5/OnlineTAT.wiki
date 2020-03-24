@@ -8,7 +8,7 @@ Date: 24 March 2020 Time: ~1 hour
  2) Managing Active/Inactive Status and Passwords of candidates.
 
 
-# **Changes to the current prototype**
+# **Changes to the current prototype/POC**
 
  1) Candidate Registration screen to have the following inputs: Name, email, band, role, mobile no and Date of Joining.(Skill is removed). 
  2) When the candidate clicks on forgot password - username and Date of Joining fields can be used to verify the candidate before proving the option to change/reset the password. 
