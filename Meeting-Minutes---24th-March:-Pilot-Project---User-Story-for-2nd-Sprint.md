@@ -7,6 +7,7 @@ Date: 24 March 2020 Time: ~1 hour
  1) Candidate Registration.
  2) Managing Active/Inactive Status and Passwords of candidates.
 
+
 # **Changes to the current prototype**
 
  1) Candidate Registration screen to have the following inputs: Name, email, band, role, mobile no and Date of Joining.(Skill is removed). 
