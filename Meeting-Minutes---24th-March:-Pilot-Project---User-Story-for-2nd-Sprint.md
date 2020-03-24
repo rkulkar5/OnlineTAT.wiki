@@ -17,6 +17,6 @@ Date: 24 March 2020 Time: ~1 hour
 
 # **Actions**
 1) Schedule Weekly checkpoint calls at Fridays 11 AM UK time and also an Sprint Increment review on 1st April. 
-2) Siva and Mukul to be involved in the Testing of our code. 
+2) Siva and Mukul to be involved in the Testing.
 
 
