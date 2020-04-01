@@ -7,15 +7,15 @@
 
 1) The pass percentage is 80% and hence we should notify the candidate on whether he has passed the test in the result page. 
 
-2) The message “Congratulations” to be removed – if the candidate has not passes the test. 
+2) The message “Congratulations” to be removed – if the candidate has not passed the test. 
 
-3) The result page should also contain the message – “Someone from the account team will connect with you regarding your progression to the further rounds”. 
+3) The result page should also contain the message “Someone from the account team will connect with you regarding your progression to the further rounds”. 
 
-4) In-case of auto-submission, the result page should specify “You have run out of time”. 
+4) In-case of auto-submission, the result page should specify that “You have run out of time”. 
 
 **Change to the Instructions Page**
 
-It should contain content requesting the user to not Logout and use the browser next & back buttons. 
+It should contain content requesting the user to not Logout and not use the browser next & back buttons.(assuming the Logout button and browser next & back buttons are disabled)
 
 **Security-related changes**
 
