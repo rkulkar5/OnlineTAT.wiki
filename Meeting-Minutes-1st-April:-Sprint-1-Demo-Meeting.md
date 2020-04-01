@@ -15,7 +15,7 @@
 
 **Change to the Instructions Page**
 
-It should contain content requesting the user to not Logout and not use the browser next & back buttons.(assuming the Logout button and browser next & back buttons are disabled)
+It should contain content requesting the user to not Logout and not use the browser next & back buttons.(assuming the Logout button and browser next & back buttons are not disabled during the test)
 
 **Security-related changes**
 
