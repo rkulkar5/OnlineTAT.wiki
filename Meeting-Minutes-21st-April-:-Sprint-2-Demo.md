@@ -11,7 +11,7 @@
 
 3) Candidate to be made inactive after login(at the moment this happens on submit of the exam). 
 
-**Future Epics:**
+**Future Epics to consider:**
 
 1) An assessment report with possible data - Date, employee name, score, final result, hyperlink to candidate's answers. This should be accessible to admin users. 
 
@@ -19,6 +19,6 @@
 
 **Actions:**
 
-1) Siva to test the inaccurate test results issues raised after Sprint-1. 
-2) Team to decide by Friday Status call on the date for the demo to leads of other towers in DWP. 
+1) Siva to test the inaccurate test results issue raised after Sprint-1. 
+2) Team to decide by Friday Status call on the date for the demo to leads of other DWP towers. 
 
