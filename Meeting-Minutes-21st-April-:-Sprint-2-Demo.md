@@ -1,6 +1,6 @@
 **Feedback on Sprint-2 Increment:**
 
-1) The password to have the following conditions
+1) The password to have the following conditions explained legibly
 
  * Minimum 8 characters long. 
  * Should contain both caps and small. 
