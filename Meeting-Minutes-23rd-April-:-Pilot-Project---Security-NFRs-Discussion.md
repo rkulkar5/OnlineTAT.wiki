@@ -23,6 +23,9 @@ c) If/when the candidate tries to close the tab/browser - a Prompt to be include
 
 # Actions:
 a) Can we use Cloudant DB(Instead of MongoDB) in IBM Cloud? 
+
 b) Is it free to host applications in IBM Cloud?
+
 c) Can we use the community version of MongoDB? 
+
 d) Worst case - can we implement using Relational DB? 
