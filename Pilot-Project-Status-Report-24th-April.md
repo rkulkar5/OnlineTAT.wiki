@@ -1,4 +1,4 @@
-Work completed from 20th April to 24th April:
+# Work completed from 20th April to 24th April:
 
 1) Discussed the scope of Sprint-3 and [finalized the same](https://github.com/rkulkar5/OnlineTAT/wiki/Meeting-Minutes-21st-April-:-Sprint-3-Scope-&-Planning). 
 2) Two rules of question selection - random question selection is successfully tested. Progress made on making sure the questions are not repeated. 
@@ -6,7 +6,7 @@ Work completed from 20th April to 24th April:
 4) [Security NFRs has been finalized](https://github.com/rkulkar5/OnlineTAT/wiki/Meeting-Minutes-23rd-April-:-Pilot-Project---Security-NFRs-Discussion) and progress made on testing the feasibility of some of the NFRs. 
 5) UI has been developed on the manage questions feature and extension of the tool to other towers - we need to check whether we can include the check-box in all browsers which we are currently testing. 
 
-Work Planned for next week:
+# Work Planned for next week:
 1) Completing the feasibility testing NFRs and implementing the feasible NFRs. 
 2) Completing the Manage Questions Feature and also Extending the tool to other towers. 
 3) 
