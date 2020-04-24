@@ -9,4 +9,4 @@
 ## Work Planned for next week:
 1) Completing the feasibility testing NFRs and implementing the feasible NFRs. 
 2) Completing the Manage Questions Feature and also Extending the tool to other towers. 
-3) 
+3) Co-ordinate the Manage Questions and  so that different 
