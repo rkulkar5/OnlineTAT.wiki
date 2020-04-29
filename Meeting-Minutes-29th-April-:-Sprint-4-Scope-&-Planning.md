@@ -7,7 +7,7 @@ Amit, Rajesh, Rashmi and Adharsh.
 # Scope for Sprint-4
 
 1) Adding Questions to Question Bank in bulk. 
-2) View Candidate Results Page(with Name, username/email, scores) with analysis of View Assessment report(via a hyperlink). 
+2) View Candidate Results Page(with Name, username/email, scores) with analysis of View Assessment report(via a hyperlink in Candidate Results Page). 
 3) Manage Metadata page - to be done for variables which we need to frequently change for example: JRSS. 
 4) Configuring no of question/timings for different JRSSs - to be a separate tab with options to choose no. of questions and timings for each JRSS. 
 5) Security NFRs to secure the REST APIs. 
