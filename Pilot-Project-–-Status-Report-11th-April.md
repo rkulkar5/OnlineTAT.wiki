@@ -20,3 +20,6 @@
 4. Bulk Upload of Questions completed with the necessary validations(for example: only .xlsx file types to be allowed for upload). 
 
 
+You can find the high-level Sprint plan with comments [here](https://ibm.box.com/s/h2zl8d9hfmuiux7tyf21hcrv648n1w5k). 
+
+
